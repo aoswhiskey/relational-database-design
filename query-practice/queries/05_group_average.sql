@@ -1,6 +1,5 @@
--- Aggregate each student's numeric assessment events BEFORE comparing to a
--- reference maximum. Membership EXISTS prevents repeated enrollments from
--- duplicating the assessment events. Malformed strings never reach an unsafe cast.
+-- Сначала считаю среднее всех числовых оценок студента, затем сравниваю с максимумом.
+-- EXISTS не даёт повторным зачислениям умножить оценки. CASE защищает преобразование текста в число.
 CREATE OR REPLACE VIEW academic.q05_group_average AS
 WITH student_means AS (
     SELECT p.person_id AS student_id,

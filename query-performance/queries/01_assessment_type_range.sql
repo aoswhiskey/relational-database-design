@@ -1,7 +1,6 @@
--- Motif of original lab 4 query 1: assessment type + assessment-ID range.
--- The original extra assessment_id > 1250972 is redundant with > 1490007.
--- COLLATE "C" makes the deliberately lexical name predicate reproducible.
--- Expected: 31999 rows. ORDER BY gives a stable fingerprint over full results.
+-- Отбор по типу и диапазону ID оценки.
+-- COLLATE "C" задаёт одинаковый порядок строк.
+-- Ожидаю 31999 строк. ORDER BY нужен для сравнения полных ответов.
 SELECT a.assessment_id,
        t.name AS assessment_type,
        a.assessed_on

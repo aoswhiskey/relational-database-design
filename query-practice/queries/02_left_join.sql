@@ -1,5 +1,6 @@
--- A genuine left-preserving join. Right-side restrictions belong to ON when all
--- qualifying left people must survive. NULL means "no matching filtered row".
+-- Фильтр в ON сохраняет людей без подходящей строки справа. NULL означает отсутствие совпадения.
+-- Фильтр правой таблицы в WHERE убирает строки без совпадений.
+-- Выбор варианта зависит от нужного набора людей.
 CREATE OR REPLACE VIEW academic.q02_left_join AS
 SELECT p.person_id, s.record_book_number AS matching_record_book_number,
        e.group_code AS matching_group_code
@@ -10,9 +11,6 @@ LEFT JOIN academic.enrollments AS e
        ON e.student_id = s.person_id AND e.enrollment_id > 100410
 WHERE p.given_name COLLATE "C" < 'Николай' COLLATE "C";
 
--- This variant keeps the original WHERE semantics. Despite LEFT JOIN spelling,
--- its right-side predicates reject NULL extensions, yielding only matched rows.
--- Neither variant is universally "correct": the required row population decides.
 CREATE OR REPLACE VIEW academic.q02_where_filter AS
 SELECT p.person_id, s.record_book_number AS matching_record_book_number,
        e.group_code AS matching_group_code

@@ -1,4 +1,4 @@
--- Original task 1: retain assessment-event multiplicity, deterministic lexical order.
+-- Сохраняю каждое событие оценивания и задаю порядок строк.
 CREATE OR REPLACE VIEW academic.q01_inner_join AS
 SELECT t.type_id, a.student_id
 FROM academic.assessment_types AS t

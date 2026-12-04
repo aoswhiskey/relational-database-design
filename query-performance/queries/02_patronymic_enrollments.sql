@@ -1,8 +1,6 @@
--- Motif of original lab 4 query 2: patronymic + enrollment person-ID filter.
--- WHERE on the right-side key intentionally rejects unmatched LEFT JOIN rows.
--- The logical task here requires a qualifying enrollment, so INNER JOIN would
--- be equivalent. This is not a demonstration of preserving unmatched people.
--- Expected: 267 rows. The synthetic patronymic is not a real personal name.
+-- Отбор по отчеству и ID человека в зачислении.
+-- Фильтр WHERE убирает строки без зачисления; здесь INNER JOIN дал бы тот же ответ.
+-- Ожидаю 267 строк. Все имена вымышлены.
 SELECT p.person_id,
        p.last_name,
        e.enrollment_id,

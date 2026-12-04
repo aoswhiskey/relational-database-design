@@ -1,5 +1,5 @@
--- A coherent analytical extension on the same academic events: activity by week,
--- an explicitly empty calendar week, LAG, cumulative count and period share.
+-- Считаю события по неделям, LAG, накопительный итог и долю за период.
+-- Неделю без событий сохраняю.
 CREATE OR REPLACE VIEW academic.q08_weekly_activity AS
 WITH calendar AS (
     SELECT d::date AS week_start

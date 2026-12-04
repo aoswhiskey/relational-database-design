@@ -1,5 +1,5 @@
--- Original boundary is strict: after 2012-09-01, not on/after.
--- Grain: an enrollment/order item; different enrollments are not silently merged.
+-- Дата строго позже 2012-09-01.
+-- Каждое зачисление сохраняю отдельно.
 CREATE OR REPLACE VIEW academic.q06_admissions AS
 SELECT e.enrollment_id, e.group_code, p.person_id AS student_id,
        p.surname, p.given_name, p.patronymic,

@@ -1,5 +1,5 @@
--- Interpretation made explicit: teacher patronymics matching exactly ten DISTINCT
--- full-time students. Teachers and enrollment records must not multiply headcount.
+-- Ищу отчества преподавателей, совпавшие ровно с десятью разными очными студентами.
+-- Повторы преподавателей и зачислений не должны увеличивать число людей.
 CREATE OR REPLACE VIEW academic.q04_patronymics_exactly_ten AS
 WITH teacher_patronymics AS (
     SELECT DISTINCT p.patronymic

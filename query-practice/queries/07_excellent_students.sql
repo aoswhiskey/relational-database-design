@@ -1,6 +1,5 @@
--- Demo definition, not an asserted university policy:
--- at least one numeric grade, every numeric grade = 5; recognized neutral statuses
--- are ignored, but unsuccessful/missing/malformed outcomes prevent classification.
+-- Отличник здесь: есть числовая оценка, и все числовые оценки равны 5.
+-- Нейтральные статусы пропускаю. Неуспех, пропуск или неверная оценка исключают студента.
 CREATE OR REPLACE VIEW academic.q07_excellent_students AS
 SELECT s.person_id AS student_id
 FROM academic.students AS s

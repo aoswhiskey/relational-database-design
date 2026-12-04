@@ -1,4 +1,4 @@
--- Fixed reference date makes the example and its boundary tests reproducible.
+-- Фиксированная дата позволяет повторить проверку возраста.
 CREATE OR REPLACE VIEW academic.q03_under_20 AS
 SELECT EXISTS (
     SELECT 1
