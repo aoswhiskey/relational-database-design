@@ -1,0 +1,52 @@
+[
+  {
+    "view": "academic.q01_inner_join",
+    "rows": 4,
+    "sha256_ordered_csv": "f26cc71d4bfcbd74b1b4d8b89c6aaca999d1b775a02796199fb7d211dfd73ef6"
+  },
+  {
+    "view": "academic.q02_left_join",
+    "rows": 3,
+    "sha256_ordered_csv": "0a0b842d10416c0067240b8d1580723b0086c544d8cb250c57387b752705b60f"
+  },
+  {
+    "view": "academic.q02_where_filter",
+    "rows": 1,
+    "sha256_ordered_csv": "43ae108c8d3b482d6a14a66d3e96d816ce2f24fa479a7bd7815d9366b13c3bae"
+  },
+  {
+    "view": "academic.q03_under_20",
+    "rows": 1,
+    "sha256_ordered_csv": "1d30dc28576465d3fa7982a500d386b39a11a07807d9e8e18f24f4b05c352e82"
+  },
+  {
+    "view": "academic.q04_patronymics_exactly_ten",
+    "rows": 1,
+    "sha256_ordered_csv": "5fecd4e72b9be92b6a50e977aba35dcc0b6eb90fe347db245928e7632285e6ca"
+  },
+  {
+    "view": "academic.q05_group_average",
+    "rows": 2,
+    "sha256_ordered_csv": "0d4da3f68082a186f71ec87041c8fce54f523d00ad171bd6cbb791cec19ffe63"
+  },
+  {
+    "view": "academic.q06_admissions",
+    "rows": 2,
+    "sha256_ordered_csv": "9d2638b4c1299af34f005b4c2d2e0f884651bcf402379ba345ecc85a100d93f7"
+  },
+  {
+    "view": "academic.q07_excellent_count",
+    "rows": 1,
+    "sha256_ordered_csv": "b08f418edee69e920d6a24702afd9526a83ae377109a3d5404efd7d9b8276b99"
+  },
+  {
+    "view": "academic.q07_excellent_students",
+    "rows": 2,
+    "sha256_ordered_csv": "c656d2f8a365b55a7fc7e1605bc5ff32799b662fa3ff7d53b857e0a78fa90f26"
+  },
+  {
+    "view": "academic.q08_weekly_activity",
+    "rows": 4,
+    "sha256_ordered_csv": "09e46d68cc8ebcbdf3b7dff578cf380ee82c9c6adc80d3586296d360923b4e2a"
+  }
+]

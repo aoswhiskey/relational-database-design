@@ -1,0 +1,212 @@
+ distance_km |   distance_miles   
+-------------+--------------------
+           5 | 3.1068559611866697
+(1 row)
+
+ from_id | from_name | to_id |      to_name       | distance_km 
+---------+-----------+-------+--------------------+-------------
+       1 | Liz       |     2 | Diaspar            |           5
+       1 | Liz       |     3 | Somewhere          |          12
+       1 | Liz       |     4 | Somewhere          |          13
+       1 | Liz       |     5 | Shared coordinates |           0
+       2 | Diaspar   |     3 | Somewhere          |          13
+       2 | Diaspar   |     4 | Somewhere          |          12
+       2 | Diaspar   |     5 | Shared coordinates |           5
+       3 | Somewhere |     4 | Somewhere          |           5
+       3 | Somewhere |     5 | Shared coordinates |          12
+       4 | Somewhere |     5 | Shared coordinates |          13
+(10 rows)
+
+ goal_id |       name       | recorded_achievers 
+---------+------------------+--------------------
+       1 | end_of_isolation |                  2
+       2 | explore          |                  1
+       3 | unrecorded_goal  |                  0
+(3 rows)
+
+ people_id |  name  | visited_places 
+-----------+--------+----------------
+         1 | Olwin  |              2
+         2 | Hilvar |              1
+         3 | Olwin  |              1
+         4 | Nara   |              0
+(4 rows)
+
+ type_id | student_id 
+---------+------------
+       2 |     200011
+       2 |     200011
+       2 |     200012
+       4 |     200020
+(4 rows)
+
+ person_id | matching_record_book_number | matching_group_code 
+-----------+-----------------------------+---------------------
+    105590 | DEMO-TARGET-RB              | TARGET
+    105591 |                             | 
+    105592 |                             | 
+(3 rows)
+
+ person_id | matching_record_book_number | matching_group_code 
+-----------+-----------------------------+---------------------
+    105590 | DEMO-TARGET-RB              | TARGET
+(1 row)
+
+ has_under_20 
+--------------
+ t
+(1 row)
+
+ patronymic | student_count 
+------------+---------------
+ DemoTen    |            10
+(1 row)
+
+ student_id |            full_name             |   average_grade    | numeric_assessment_count | excluded_assessment_count 
+------------+----------------------------------+--------------------+--------------------------+---------------------------
+     200001 | DemoStudent-01 Я-Демо-01 DemoTen | 4.0000000000000000 |                        2 |                         0
+     200003 | DemoStudent-03 Я-Демо-03 DemoTen | 4.0000000000000000 |                        2 |                         2
+(2 rows)
+
+ enrollment_id | group_code | student_id |     surname     | given_name | patronymic | order_number | order_state 
+---------------+------------+------------+-----------------+------------+------------+--------------+-------------
+        301001 | AD-A       |     201001 | DemoAdmission-1 | Я-приём-1  | DemoOther  | DEMO-A       | confirmed
+        301002 | AD-B       |     201002 | DemoAdmission-2 | Я-приём-2  | DemoOther  | DEMO-B       | confirmed
+(2 rows)
+
+ student_id 
+------------
+     200006
+     200015
+(2 rows)
+
+ excellent_student_count 
+-------------------------
+                       2
+(1 row)
+
+ week_start | assessment_count | numeric_assessment_count | previous_week_count | change_from_previous_week | cumulative_count |      period_share      |  numeric_grade_share   
+------------+------------------+--------------------------+---------------------+---------------------------+------------------+------------------------+------------------------
+ 2025-01-06 |               17 |                       14 |                     |                           |               17 | 0.48571428571428571429 | 0.82352941176470588235
+ 2025-01-13 |                4 |                        4 |                  17 |                       -13 |               21 | 0.11428571428571428571 | 1.00000000000000000000
+ 2025-01-20 |               14 |                        4 |                   4 |                        10 |               35 | 0.40000000000000000000 | 0.28571428571428571429
+ 2025-01-27 |                0 |                        0 |                  14 |                       -14 |               35 | 0.00000000000000000000 |                       
+(4 rows)
+
+              validation              
+--------------------------------------
+ schema-design: all assertions passed
+(1 row)
+
+ _assert_true 
+--------------
+ 
+(1 row)
+
+ _assert_true 
+--------------
+ 
+(1 row)
+
+ _assert_true 
+--------------
+ 
+(1 row)
+
+ _assert_true 
+--------------
+ 
+(1 row)
+
+ _assert_true 
+--------------
+ 
+(1 row)
+
+ _assert_true 
+--------------
+ 
+(1 row)
+
+ _assert_true 
+--------------
+ 
+(1 row)
+
+ _assert_true 
+--------------
+ 
+(1 row)
+
+ _assert_true 
+--------------
+ 
+(1 row)
+
+ _assert_true 
+--------------
+ 
+(1 row)
+
+ _assert_true 
+--------------
+ 
+(1 row)
+
+ _assert_true 
+--------------
+ 
+(1 row)
+
+ _assert_true 
+--------------
+ 
+(1 row)
+
+ _assert_true 
+--------------
+ 
+(1 row)
+
+ _assert_true 
+--------------
+ 
+(1 row)
+
+ _expect_error 
+---------------
+ 
+(1 row)
+
+ _expect_error 
+---------------
+ 
+(1 row)
+
+ _expect_error 
+---------------
+ 
+(1 row)
+
+ _expect_error 
+---------------
+ 
+(1 row)
+
+ _expect_error 
+---------------
+ 
+(1 row)
+
+ _assert_true 
+--------------
+ 
+(1 row)
+
+              validation               
+---------------------------------------
+ query-practice: all assertions passed
+(1 row)
+
+
+PASS: psql -f bootstrap, SQL assertions, safe duplicate rejection

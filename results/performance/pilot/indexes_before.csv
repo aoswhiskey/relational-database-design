@@ -1,0 +1,6 @@
+tablename,indexname,indexdef
+assessment_types,assessment_types_name_key,CREATE UNIQUE INDEX assessment_types_name_key ON portfolio_bench.assessment_types USING btree (name)
+assessment_types,assessment_types_pkey,CREATE UNIQUE INDEX assessment_types_pkey ON portfolio_bench.assessment_types USING btree (type_id)
+assessments,assessments_pkey,CREATE UNIQUE INDEX assessments_pkey ON portfolio_bench.assessments USING btree (assessment_id)
+enrollments,enrollments_pkey,CREATE UNIQUE INDEX enrollments_pkey ON portfolio_bench.enrollments USING btree (enrollment_id)
+people,people_pkey,CREATE UNIQUE INDEX people_pkey ON portfolio_bench.people USING btree (person_id)

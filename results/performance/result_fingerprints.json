@@ -1,0 +1,21 @@
+{
+  "q01": {
+    "rows": 31999,
+    "sha256_ordered_csv": "e7ec2c946d06e9805d31d1e1a7002bc67f6366f8496569f007d0854a986cc330",
+    "columns": [
+      "assessment_id",
+      "assessment_type",
+      "assessed_on"
+    ]
+  },
+  "q02": {
+    "rows": 267,
+    "sha256_ordered_csv": "861df4017215286b6fb38c26651dd598e61c56048afad4c5711165f004a6f140",
+    "columns": [
+      "person_id",
+      "last_name",
+      "enrollment_id",
+      "enrolled_on"
+    ]
+  }
+}

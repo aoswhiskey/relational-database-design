@@ -1,0 +1,3 @@
+student_id,full_name,average_grade,numeric_assessment_count,excluded_assessment_count
+200001,DemoStudent-01 Я-Демо-01 DemoTen,4.0000000000000000,2,0
+200003,DemoStudent-03 Я-Демо-03 DemoTen,4.0000000000000000,2,2

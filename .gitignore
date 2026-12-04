@@ -1,0 +1,12 @@
+.work/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.DS_Store
+Thumbs.db
+
+# Local environment and temporary files
+node_modules/
+.ipynb_checkpoints/
+.env.*

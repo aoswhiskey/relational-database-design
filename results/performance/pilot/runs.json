@@ -1,0 +1,417 @@
+[
+  {
+    "query": "q01",
+    "phase": "before",
+    "repetition": 1,
+    "execution_ms": 33.432,
+    "planning_ms": 1.188,
+    "actual_rows": 31999,
+    "shared_hit_blocks": 1622,
+    "shared_read_blocks": 0,
+    "temp_read_blocks": 0,
+    "temp_written_blocks": 0,
+    "node_types": [
+      "Nested Loop",
+      "Index Scan",
+      "Materialize",
+      "Seq Scan"
+    ],
+    "index_names": [
+      "assessments_pkey"
+    ]
+  },
+  {
+    "query": "q01",
+    "phase": "before",
+    "repetition": 2,
+    "execution_ms": 33.56,
+    "planning_ms": 1.252,
+    "actual_rows": 31999,
+    "shared_hit_blocks": 1622,
+    "shared_read_blocks": 0,
+    "temp_read_blocks": 0,
+    "temp_written_blocks": 0,
+    "node_types": [
+      "Nested Loop",
+      "Index Scan",
+      "Materialize",
+      "Seq Scan"
+    ],
+    "index_names": [
+      "assessments_pkey"
+    ]
+  },
+  {
+    "query": "q01",
+    "phase": "before",
+    "repetition": 3,
+    "execution_ms": 35.816,
+    "planning_ms": 1.274,
+    "actual_rows": 31999,
+    "shared_hit_blocks": 1622,
+    "shared_read_blocks": 0,
+    "temp_read_blocks": 0,
+    "temp_written_blocks": 0,
+    "node_types": [
+      "Nested Loop",
+      "Index Scan",
+      "Materialize",
+      "Seq Scan"
+    ],
+    "index_names": [
+      "assessments_pkey"
+    ]
+  },
+  {
+    "query": "q01",
+    "phase": "before",
+    "repetition": 4,
+    "execution_ms": 34.622,
+    "planning_ms": 1.242,
+    "actual_rows": 31999,
+    "shared_hit_blocks": 1622,
+    "shared_read_blocks": 0,
+    "temp_read_blocks": 0,
+    "temp_written_blocks": 0,
+    "node_types": [
+      "Nested Loop",
+      "Index Scan",
+      "Materialize",
+      "Seq Scan"
+    ],
+    "index_names": [
+      "assessments_pkey"
+    ]
+  },
+  {
+    "query": "q01",
+    "phase": "before",
+    "repetition": 5,
+    "execution_ms": 33.536,
+    "planning_ms": 1.192,
+    "actual_rows": 31999,
+    "shared_hit_blocks": 1622,
+    "shared_read_blocks": 0,
+    "temp_read_blocks": 0,
+    "temp_written_blocks": 0,
+    "node_types": [
+      "Nested Loop",
+      "Index Scan",
+      "Materialize",
+      "Seq Scan"
+    ],
+    "index_names": [
+      "assessments_pkey"
+    ]
+  },
+  {
+    "query": "q02",
+    "phase": "before",
+    "repetition": 1,
+    "execution_ms": 5.614,
+    "planning_ms": 0.768,
+    "actual_rows": 267,
+    "shared_hit_blocks": 792,
+    "shared_read_blocks": 0,
+    "temp_read_blocks": 0,
+    "temp_written_blocks": 0,
+    "node_types": [
+      "Sort",
+      "Hash Join",
+      "Seq Scan",
+      "Hash"
+    ],
+    "index_names": []
+  },
+  {
+    "query": "q02",
+    "phase": "before",
+    "repetition": 2,
+    "execution_ms": 5.284,
+    "planning_ms": 0.762,
+    "actual_rows": 267,
+    "shared_hit_blocks": 792,
+    "shared_read_blocks": 0,
+    "temp_read_blocks": 0,
+    "temp_written_blocks": 0,
+    "node_types": [
+      "Sort",
+      "Hash Join",
+      "Seq Scan",
+      "Hash"
+    ],
+    "index_names": []
+  },
+  {
+    "query": "q02",
+    "phase": "before",
+    "repetition": 3,
+    "execution_ms": 6.505,
+    "planning_ms": 0.918,
+    "actual_rows": 267,
+    "shared_hit_blocks": 792,
+    "shared_read_blocks": 0,
+    "temp_read_blocks": 0,
+    "temp_written_blocks": 0,
+    "node_types": [
+      "Sort",
+      "Hash Join",
+      "Seq Scan",
+      "Hash"
+    ],
+    "index_names": []
+  },
+  {
+    "query": "q02",
+    "phase": "before",
+    "repetition": 4,
+    "execution_ms": 5.312,
+    "planning_ms": 0.895,
+    "actual_rows": 267,
+    "shared_hit_blocks": 792,
+    "shared_read_blocks": 0,
+    "temp_read_blocks": 0,
+    "temp_written_blocks": 0,
+    "node_types": [
+      "Sort",
+      "Hash Join",
+      "Seq Scan",
+      "Hash"
+    ],
+    "index_names": []
+  },
+  {
+    "query": "q02",
+    "phase": "before",
+    "repetition": 5,
+    "execution_ms": 5.357,
+    "planning_ms": 0.92,
+    "actual_rows": 267,
+    "shared_hit_blocks": 792,
+    "shared_read_blocks": 0,
+    "temp_read_blocks": 0,
+    "temp_written_blocks": 0,
+    "node_types": [
+      "Sort",
+      "Hash Join",
+      "Seq Scan",
+      "Hash"
+    ],
+    "index_names": []
+  },
+  {
+    "query": "q01",
+    "phase": "after",
+    "repetition": 1,
+    "execution_ms": 8.644,
+    "planning_ms": 1.291,
+    "actual_rows": 31999,
+    "shared_hit_blocks": 169,
+    "shared_read_blocks": 0,
+    "temp_read_blocks": 0,
+    "temp_written_blocks": 0,
+    "node_types": [
+      "Sort",
+      "Nested Loop",
+      "Seq Scan",
+      "Index Only Scan"
+    ],
+    "index_names": [
+      "assessments_type_id_assessment_id_cover_idx"
+    ]
+  },
+  {
+    "query": "q01",
+    "phase": "after",
+    "repetition": 2,
+    "execution_ms": 11.105,
+    "planning_ms": 1.289,
+    "actual_rows": 31999,
+    "shared_hit_blocks": 169,
+    "shared_read_blocks": 0,
+    "temp_read_blocks": 0,
+    "temp_written_blocks": 0,
+    "node_types": [
+      "Sort",
+      "Nested Loop",
+      "Seq Scan",
+      "Index Only Scan"
+    ],
+    "index_names": [
+      "assessments_type_id_assessment_id_cover_idx"
+    ]
+  },
+  {
+    "query": "q01",
+    "phase": "after",
+    "repetition": 3,
+    "execution_ms": 9.447,
+    "planning_ms": 1.296,
+    "actual_rows": 31999,
+    "shared_hit_blocks": 169,
+    "shared_read_blocks": 0,
+    "temp_read_blocks": 0,
+    "temp_written_blocks": 0,
+    "node_types": [
+      "Sort",
+      "Nested Loop",
+      "Seq Scan",
+      "Index Only Scan"
+    ],
+    "index_names": [
+      "assessments_type_id_assessment_id_cover_idx"
+    ]
+  },
+  {
+    "query": "q01",
+    "phase": "after",
+    "repetition": 4,
+    "execution_ms": 9.383,
+    "planning_ms": 1.354,
+    "actual_rows": 31999,
+    "shared_hit_blocks": 169,
+    "shared_read_blocks": 0,
+    "temp_read_blocks": 0,
+    "temp_written_blocks": 0,
+    "node_types": [
+      "Sort",
+      "Nested Loop",
+      "Seq Scan",
+      "Index Only Scan"
+    ],
+    "index_names": [
+      "assessments_type_id_assessment_id_cover_idx"
+    ]
+  },
+  {
+    "query": "q01",
+    "phase": "after",
+    "repetition": 5,
+    "execution_ms": 9.632,
+    "planning_ms": 1.406,
+    "actual_rows": 31999,
+    "shared_hit_blocks": 169,
+    "shared_read_blocks": 0,
+    "temp_read_blocks": 0,
+    "temp_written_blocks": 0,
+    "node_types": [
+      "Sort",
+      "Nested Loop",
+      "Seq Scan",
+      "Index Only Scan"
+    ],
+    "index_names": [
+      "assessments_type_id_assessment_id_cover_idx"
+    ]
+  },
+  {
+    "query": "q02",
+    "phase": "after",
+    "repetition": 1,
+    "execution_ms": 3.415,
+    "planning_ms": 1.305,
+    "actual_rows": 267,
+    "shared_hit_blocks": 344,
+    "shared_read_blocks": 0,
+    "temp_read_blocks": 0,
+    "temp_written_blocks": 0,
+    "node_types": [
+      "Sort",
+      "Hash Join",
+      "Seq Scan",
+      "Hash",
+      "Index Only Scan"
+    ],
+    "index_names": [
+      "people_patronymic_person_id_cover_idx"
+    ]
+  },
+  {
+    "query": "q02",
+    "phase": "after",
+    "repetition": 2,
+    "execution_ms": 3.191,
+    "planning_ms": 1.079,
+    "actual_rows": 267,
+    "shared_hit_blocks": 344,
+    "shared_read_blocks": 0,
+    "temp_read_blocks": 0,
+    "temp_written_blocks": 0,
+    "node_types": [
+      "Sort",
+      "Hash Join",
+      "Seq Scan",
+      "Hash",
+      "Index Only Scan"
+    ],
+    "index_names": [
+      "people_patronymic_person_id_cover_idx"
+    ]
+  },
+  {
+    "query": "q02",
+    "phase": "after",
+    "repetition": 3,
+    "execution_ms": 3.497,
+    "planning_ms": 1.258,
+    "actual_rows": 267,
+    "shared_hit_blocks": 344,
+    "shared_read_blocks": 0,
+    "temp_read_blocks": 0,
+    "temp_written_blocks": 0,
+    "node_types": [
+      "Sort",
+      "Hash Join",
+      "Seq Scan",
+      "Hash",
+      "Index Only Scan"
+    ],
+    "index_names": [
+      "people_patronymic_person_id_cover_idx"
+    ]
+  },
+  {
+    "query": "q02",
+    "phase": "after",
+    "repetition": 4,
+    "execution_ms": 3.476,
+    "planning_ms": 1.007,
+    "actual_rows": 267,
+    "shared_hit_blocks": 344,
+    "shared_read_blocks": 0,
+    "temp_read_blocks": 0,
+    "temp_written_blocks": 0,
+    "node_types": [
+      "Sort",
+      "Hash Join",
+      "Seq Scan",
+      "Hash",
+      "Index Only Scan"
+    ],
+    "index_names": [
+      "people_patronymic_person_id_cover_idx"
+    ]
+  },
+  {
+    "query": "q02",
+    "phase": "after",
+    "repetition": 5,
+    "execution_ms": 3.22,
+    "planning_ms": 1.059,
+    "actual_rows": 267,
+    "shared_hit_blocks": 344,
+    "shared_read_blocks": 0,
+    "temp_read_blocks": 0,
+    "temp_written_blocks": 0,
+    "node_types": [
+      "Sort",
+      "Hash Join",
+      "Seq Scan",
+      "Hash",
+      "Index Only Scan"
+    ],
+    "index_names": [
+      "people_patronymic_person_id_cover_idx"
+    ]
+  }
+]

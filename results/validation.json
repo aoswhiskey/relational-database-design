@@ -1,0 +1,12 @@
+{
+  "sql_assertion_suites": [
+    "schema-design",
+    "query-practice"
+  ],
+  "status": "passed",
+  "independent_distance_checks": 6,
+  "exported_query_views": 10,
+  "performance_queries": 2,
+  "measured_explain_plans": 20,
+  "note": "These checks verify the synthetic demo and stated assumptions; they do not prove all real-world functional dependencies or performance."
+}

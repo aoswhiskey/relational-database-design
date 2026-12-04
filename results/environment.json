@@ -1,0 +1,88 @@
+{
+  "server_version": "17.11",
+  "server_version_full": "PostgreSQL 17.11 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit",
+  "image_requested": "postgres:17-alpine",
+  "image_id": "sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b",
+  "image_repo_digests": [
+    "postgres@sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b"
+  ],
+  "network": "none; no host ports; Unix-socket psql inside container",
+  "storage": "fresh tmpfs, 512 MiB",
+  "repetitions": 5,
+  "warmups_per_query_per_phase": 1,
+  "settings": {
+    "block_size": {
+      "setting": "8192",
+      "unit": null,
+      "source": "default"
+    },
+    "effective_cache_size": {
+      "setting": "524288",
+      "unit": "8kB",
+      "source": "default"
+    },
+    "jit": {
+      "setting": "on",
+      "unit": null,
+      "source": "default"
+    },
+    "max_parallel_workers_per_gather": {
+      "setting": "2",
+      "unit": null,
+      "source": "default"
+    },
+    "random_page_cost": {
+      "setting": "4",
+      "unit": null,
+      "source": "default"
+    },
+    "seq_page_cost": {
+      "setting": "1",
+      "unit": null,
+      "source": "default"
+    },
+    "server_encoding": {
+      "setting": "UTF8",
+      "unit": null,
+      "source": "default"
+    },
+    "shared_buffers": {
+      "setting": "16384",
+      "unit": "8kB",
+      "source": "configuration file"
+    },
+    "work_mem": {
+      "setting": "4096",
+      "unit": "kB",
+      "source": "default"
+    }
+  },
+  "database_locale": {
+    "collation": "en_US.utf8",
+    "ctype": "en_US.utf8"
+  },
+  "sql_sha256": {
+    "schema-design/demonstration.sql": "6ba4268db809ae88d6d5b5431d2c77ea2deb613774f0324bf373cb86876db02b",
+    "schema-design/functions.sql": "ceb3c1f58bb03d60b3968ad1fac1f48693dd649a6c05bc9ee5043f9c212ab77b",
+    "schema-design/schema.sql": "164216b4f9fde3720a3cb558ddcb9d3d38e68606638a3873ad2d8e35b544d289",
+    "schema-design/seed.sql": "5c7e5ac691ae454a2cf40eb17bb23f6373cfe1168aaffde511f33e9f6c0bb278",
+    "schema-design/tests.sql": "64fddd58475f8189fdfa467fd55f6e44b7a6673b3d855893d49d0c7868732bbc",
+    "query-practice/queries/01_inner_join.sql": "6de18b8f547ba15c2a1ad8924fb478ebf4347175dddb124e1e09308bc672ff6c",
+    "query-practice/queries/02_left_join.sql": "ae7df4fafab7845324f42a1d7c484b2c99d1bef1e118cc3cec3ac90e1b42536b",
+    "query-practice/queries/03_under_20.sql": "c8f0d46c7f5c28b8d8ea49b78df272ecb8fa460ee21a90c19c6dd9b9640f237d",
+    "query-practice/queries/04_patronymics_exactly_ten.sql": "070123afc1245c953245cbeea71b5186d04f2e4dbe5541ff55a0c80f025523e7",
+    "query-practice/queries/05_group_average.sql": "dc01703125d69f357cede42e21c6b3628a698424a5d2e17164c885d0d6de1992",
+    "query-practice/queries/06_admissions.sql": "af0fb60519aead8088393027aa7397ff6c900dd088083dddd9467b5ce7a36931",
+    "query-practice/queries/07_excellent_students.sql": "a016264ea66534674830f696af2e0f86698bd87adee23422babcd160daacb272",
+    "query-practice/queries/08_weekly_activity.sql": "d1274551adaa10062137a210ec7ec2b3aea48373c007477c9fb530f1308fd7ac",
+    "query-practice/schema.sql": "5ae371c2d180774c8138538c2993522f6fa826d324dc3a4404d2a99f9a177efa",
+    "query-practice/seed.sql": "41644973781cef8bbd1672ce080e7a4645806c2a697b940525d404ff30352700",
+    "query-practice/tests.sql": "843cf9f2d72dded78fee0a22adb40d697dc2492e0ba911ba894afccb6d55e61f",
+    "query-performance/indexes.sql": "e42b966a89cd0efb75d929bdd5e096a97c19bc7bc3ffbf31dbfa9fb59ff3b002",
+    "query-performance/queries/01_assessment_type_range.sql": "e130b8279c1d29e280dff71f3e7b65d5d13edfc8d873b8884411bdd4a778d506",
+    "query-performance/queries/02_patronymic_enrollments.sql": "ed17aa0b274cad9b866caf695336e4f927ad8a35eb02939f6756167f6e0d9215",
+    "query-performance/schema.sql": "ad7d04b7e3de192aa4edaf50f6e57f46304a27fe0455b7d24db0c0eff2e1033c",
+    "query-performance/seed.sql": "035dfeeb51a0a76c0e6b0d9c60ff96a2c579a2dfdee7b7142034bbc93ba7b42a"
+  },
+  "fixture_metadata_sha256": "5711990cfb280a2e00fa0264143432488570141cd6f2b9ae1c10abe88e4462d2"
+}

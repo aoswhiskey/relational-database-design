@@ -1,0 +1,13 @@
+relname,relkind,bytes
+assessment_types_name_key,i,16384
+assessment_types_pkey,i,16384
+assessments_pkey,i,5627904
+assessments_type_id_assessment_id_cover_idx,i,10166272
+enrollments_person_id_cover_idx,i,1638400
+enrollments_pkey,i,917504
+people_patronymic_person_id_cover_idx,i,3104768
+people_pkey,i,917504
+assessment_types,r,8192
+assessments,r,15065088
+enrollments,r,2736128
+people,r,3727360

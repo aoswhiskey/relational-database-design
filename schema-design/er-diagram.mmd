@@ -1,0 +1,50 @@
+erDiagram
+    PSYCHOLOGICAL_CONDITION ||--o{ PEOPLE : describes
+    PEOPLE ||--o{ ITEM_INTERACTION : records
+    ITEM ||--o{ ITEM_INTERACTION : participates_in
+    PEOPLE ||--o{ GOAL_ACHIEVEMENT : achieves
+    GOAL ||--o{ GOAL_ACHIEVEMENT : recorded_for
+    PEOPLE ||--o{ PLACE_VISITED : visits
+    PLACE ||--o{ PLACE_VISITED : visited_by
+
+    PSYCHOLOGICAL_CONDITION {
+        bigint condition_id PK
+        text name UK
+    }
+    PEOPLE {
+        bigint people_id PK
+        text name
+        bigint condition_id FK
+        text gender
+        boolean is_isolated
+    }
+    ITEM {
+        bigint item_id PK
+        text name
+    }
+    ITEM_INTERACTION {
+        bigint people_id PK,FK
+        bigint item_id PK,FK
+        text interaction_type PK
+    }
+    GOAL {
+        bigint goal_id PK
+        text name
+    }
+    GOAL_ACHIEVEMENT {
+        bigint people_id PK,FK
+        bigint goal_id PK,FK
+        timestamptz achieved_at
+    }
+    PLACE {
+        bigint place_id PK
+        text name
+        numeric x_km
+        numeric y_km
+        numeric z_km
+    }
+    PLACE_VISITED {
+        bigint people_id PK,FK
+        bigint place_id PK,FK
+        timestamptz first_visited_at
+    }

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="980" viewBox="0 0 1320 980" role="img" aria-labelledby="title desc">
+<title id="title">ER-диаграмма схемы world</title>
+<desc id="desc">Восемь таблиц. Справочник состояний связан с людьми. Люди связаны с предметами, целями и местами через составные таблицы фактов. Ровно один родитель соответствует нулю или многим фактам связи.</desc>
+<rect width="1320" height="980" fill="#ffffff"/>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif;fill:#203746} .field{font-family:DejaVu Sans Mono,Consolas,monospace;font-size:15px}.card{font-size:15px;fill:#456b82;font-weight:600}.edge{fill:none;stroke:#718c9c;stroke-width:2}</style>
+<g class="edge">
+<path d="M210 155 V230"/>
+<path d="M380 280 H495"/>
+<path d="M875 295 H1010"/>
+<path d="M380 345 H435 V595 H495"/>
+<path d="M380 630 H465 V645 H495"/>
+<path d="M380 385 H415 V825 H495"/>
+<path d="M875 840 H960 V760 H1010"/>
+</g>
+<g class="card">
+<text x="220" y="180">1</text><text x="220" y="218">0..N</text>
+<text x="391" y="270">1</text><text x="448" y="270">0..N</text>
+<text x="886" y="285">0..N</text><text x="985" y="285">1</text>
+<text x="389" y="335">1</text><text x="448" y="585">0..N</text>
+<text x="390" y="620">1</text><text x="445" y="672">0..N</text>
+<text x="389" y="416">1</text><text x="448" y="815">0..N</text>
+<text x="886" y="830">0..N</text><text x="985" y="750">1</text>
+</g>
+<g><rect x="40" y="35" width="340" height="119" rx="7" fill="#f8fafc" stroke="#9bb0bd" stroke-width="1.5"/><path d="M47 35 H373 Q380 35 380 42 V78 H40 V42 Q40 35 47 35" fill="#245b78"/><text x="55" y="64" style="fill:white;font-size:17px;font-weight:700">psychological_condition</text><text class="field" x="55" y="105">PK  condition_id · bigint</text><text class="field" x="55" y="132">UK  name · text NOT NULL</text></g>
+<g><rect x="40" y="230" width="340" height="200" rx="7" fill="#f8fafc" stroke="#9bb0bd" stroke-width="1.5"/><path d="M47 230 H373 Q380 230 380 237 V273 H40 V237 Q40 230 47 230" fill="#245b78"/><text x="55" y="259" style="fill:white;font-size:17px;font-weight:700">people</text><text class="field" x="55" y="300">PK  people_id · bigint</text><text class="field" x="55" y="327">    name · text</text><text class="field" x="55" y="354">FK  condition_id · bigint</text><text class="field" x="55" y="381">    gender · text</text><text class="field" x="55" y="408">    is_isolated · boolean</text></g>
+<g><rect x="1010" y="230" width="260" height="119" rx="7" fill="#f8fafc" stroke="#9bb0bd" stroke-width="1.5"/><path d="M1017 230 H1263 Q1270 230 1270 237 V273 H1010 V237 Q1010 230 1017 230" fill="#245b78"/><text x="1025" y="259" style="fill:white;font-size:17px;font-weight:700">item</text><text class="field" x="1025" y="300">PK  item_id · bigint</text><text class="field" x="1025" y="327">    name · text</text></g>
+<g><rect x="495" y="250" width="380" height="146" rx="7" fill="#f8fafc" stroke="#9bb0bd" stroke-width="1.5"/><path d="M502 250 H868 Q875 250 875 257 V293 H495 V257 Q495 250 502 250" fill="#245b78"/><text x="510" y="279" style="fill:white;font-size:17px;font-weight:700">item_interaction</text><text class="field" x="510" y="320">PK,FK people_id · bigint</text><text class="field" x="510" y="347">PK,FK item_id · bigint</text><text class="field" x="510" y="374">PK    interaction_type · text</text></g>
+<g><rect x="40" y="585" width="340" height="119" rx="7" fill="#f8fafc" stroke="#9bb0bd" stroke-width="1.5"/><path d="M47 585 H373 Q380 585 380 592 V628 H40 V592 Q40 585 47 585" fill="#245b78"/><text x="55" y="614" style="fill:white;font-size:17px;font-weight:700">goal</text><text class="field" x="55" y="655">PK  goal_id · bigint</text><text class="field" x="55" y="682">    name · text</text></g>
+<g><rect x="495" y="550" width="380" height="146" rx="7" fill="#f8fafc" stroke="#9bb0bd" stroke-width="1.5"/><path d="M502 550 H868 Q875 550 875 557 V593 H495 V557 Q495 550 502 550" fill="#245b78"/><text x="510" y="579" style="fill:white;font-size:17px;font-weight:700">goal_achievement</text><text class="field" x="510" y="620">PK,FK people_id · bigint</text><text class="field" x="510" y="647">PK,FK goal_id · bigint</text><text class="field" x="510" y="674">      achieved_at · timestamptz</text></g>
+<g><rect x="1010" y="610" width="260" height="200" rx="7" fill="#f8fafc" stroke="#9bb0bd" stroke-width="1.5"/><path d="M1017 610 H1263 Q1270 610 1270 617 V653 H1010 V617 Q1010 610 1017 610" fill="#245b78"/><text x="1025" y="639" style="fill:white;font-size:17px;font-weight:700">place</text><text class="field" x="1025" y="680">PK  place_id · bigint</text><text class="field" x="1025" y="707">    name · text</text><text class="field" x="1025" y="734">    x_km · numeric(14,6)</text><text class="field" x="1025" y="761">    y_km · numeric(14,6)</text><text class="field" x="1025" y="788">    z_km · numeric(14,6)</text></g>
+<g><rect x="495" y="780" width="380" height="146" rx="7" fill="#f8fafc" stroke="#9bb0bd" stroke-width="1.5"/><path d="M502 780 H868 Q875 780 875 787 V823 H495 V787 Q495 780 502 780" fill="#245b78"/><text x="510" y="809" style="fill:white;font-size:17px;font-weight:700">place_visited</text><text class="field" x="510" y="850">PK,FK people_id · bigint</text><text class="field" x="510" y="877">PK,FK place_id · bigint</text><text class="field" x="510" y="904">      first_visited_at · timestamptz</text></g>
+<text x="40" y="940" font-size="16">world · Cartesian coordinates in km · 1 parent → 0..N recorded facts · Names need not be unique</text>
+</svg>
+
